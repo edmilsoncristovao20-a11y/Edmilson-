@@ -1,0 +1,6 @@
+{
+  "name": "PyVPN Control Center",
+  "description": "A technical dashboard for managing and monitoring your Python-based encrypted VPN tunnel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
